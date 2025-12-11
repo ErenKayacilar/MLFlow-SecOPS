@@ -150,21 +150,6 @@
       "version": "3.1.45"
     },
     {
-      "bom-ref": "ImageHash==4.3.2",
-      "description": "Image Hashing library",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/JohannesBuchner/imagehash"
-        }
-      ],
-      "name": "ImageHash",
-      "purl": "pkg:pypi/imagehash@4.3.2",
-      "type": "library",
-      "version": "4.3.2"
-    },
-    {
       "bom-ref": "Jinja2==3.1.6",
       "description": "A very fast and expressive template engine.",
       "externalReferences": [
@@ -284,7 +269,7 @@
       "version": "3.10"
     },
     {
-      "bom-ref": "MarkupSafe==2.1.5",
+      "bom-ref": "MarkupSafe==3.0.3",
       "description": "Safely add untrusted strings to HTML/XML markup.",
       "externalReferences": [
         {
@@ -298,12 +283,7 @@
           "url": "https://markupsafe.palletsprojects.com/"
         },
         {
-          "comment": "from packaging metadata Project-URL: Issue Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/pallets/markupsafe/issues/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source Code",
+          "comment": "from packaging metadata Project-URL: Source",
           "type": "other",
           "url": "https://github.com/pallets/markupsafe/"
         },
@@ -315,12 +295,7 @@
         {
           "comment": "from packaging metadata Project-URL: Changes",
           "type": "release-notes",
-          "url": "https://markupsafe.palletsprojects.com/changes/"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://palletsprojects.com/p/markupsafe/"
+          "url": "https://markupsafe.palletsprojects.com/page/changes/"
         }
       ],
       "licenses": [
@@ -329,18 +304,12 @@
             "acknowledgement": "declared",
             "id": "BSD-3-Clause"
           }
-        },
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: BSD License"
-          }
         }
       ],
       "name": "MarkupSafe",
-      "purl": "pkg:pypi/markupsafe@2.1.5",
+      "purl": "pkg:pypi/markupsafe@3.0.3",
       "type": "library",
-      "version": "2.1.5"
+      "version": "3.0.3"
     },
     {
       "bom-ref": "PyDrive2==1.21.3",
@@ -401,37 +370,6 @@
       "purl": "pkg:pypi/pyjwt@2.10.1",
       "type": "library",
       "version": "2.10.1"
-    },
-    {
-      "bom-ref": "PyWavelets==1.9.0",
-      "description": "PyWavelets, wavelet transform module",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: documentation",
-          "type": "documentation",
-          "url": "https://pywavelets.readthedocs.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: source",
-          "type": "other",
-          "url": "https://github.com/PyWavelets/pywt"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: homepage",
-          "type": "website",
-          "url": "https://github.com/PyWavelets/pywt"
-        }
-      ],
-      "licenses": [
-        {
-          "acknowledgement": "declared",
-          "expression": "MIT AND BSD-3-Clause"
-        }
-      ],
-      "name": "PyWavelets",
-      "purl": "pkg:pypi/pywavelets@1.9.0",
-      "type": "library",
-      "version": "1.9.0"
     },
     {
       "bom-ref": "PyYAML==6.0.3",
@@ -579,7 +517,7 @@
       "version": "3.14.3"
     },
     {
-      "bom-ref": "SQLAlchemy==2.0.44",
+      "bom-ref": "SQLAlchemy==2.0.45",
       "description": "Database Abstraction Library",
       "externalReferences": [
         {
@@ -607,9 +545,9 @@
         }
       ],
       "name": "SQLAlchemy",
-      "purl": "pkg:pypi/sqlalchemy@2.0.44",
+      "purl": "pkg:pypi/sqlalchemy@2.0.45",
       "type": "library",
-      "version": "2.0.44"
+      "version": "2.0.45"
     },
     {
       "bom-ref": "Send2Trash==1.8.3",
@@ -1446,50 +1384,6 @@
       "version": "1.4.0"
     },
     {
-      "bom-ref": "asgiref==3.11.0",
-      "description": "ASGI specs, helper code, and adapters",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://asgi.readthedocs.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Further Documentation",
-          "type": "other",
-          "url": "https://docs.djangoproject.com/en/stable/topics/async/#async-adapter-functions"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/django/asgiref/blob/master/CHANGELOG.txt"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/django/asgiref/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "BSD-3-Clause"
-          }
-        },
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: BSD License"
-          }
-        }
-      ],
-      "name": "asgiref",
-      "purl": "pkg:pypi/asgiref@3.11.0",
-      "type": "library",
-      "version": "3.11.0"
-    },
-    {
       "bom-ref": "asttokens==3.0.1",
       "description": "Annotate AST trees with source code positions",
       "externalReferences": [
@@ -1719,7 +1613,7 @@
       "version": "0.1.2"
     },
     {
-      "bom-ref": "azure-core==1.36.0",
+      "bom-ref": "azure-core==1.37.0",
       "description": "Microsoft Azure Core Library for Python",
       "externalReferences": [
         {
@@ -1743,9 +1637,9 @@
           "value": "aio"
         }
       ],
-      "purl": "pkg:pypi/azure-core@1.36.0",
+      "purl": "pkg:pypi/azure-core@1.37.0",
       "type": "library",
-      "version": "1.36.0"
+      "version": "1.37.0"
     },
     {
       "bom-ref": "azure-datalake-store==0.0.53",
@@ -2603,12 +2497,20 @@
       "version": "2.4.3"
     },
     {
-      "bom-ref": "cohere==4.57",
-      "description": "Python SDK for the Cohere API",
+      "bom-ref": "cohere==5.20.0",
+      "description": "",
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "MIT"
+          }
+        }
+      ],
       "name": "cohere",
-      "purl": "pkg:pypi/cohere@4.57",
+      "purl": "pkg:pypi/cohere@5.20.0",
       "type": "library",
-      "version": "4.57"
+      "version": "5.20.0"
     },
     {
       "bom-ref": "colorama==0.4.6",
@@ -2752,7 +2654,7 @@
       "version": "1.7"
     },
     {
-      "bom-ref": "credoai-lens==0.1.6",
+      "bom-ref": "credoai-lens==0.1.0",
       "description": "Lens: comprehensive assessment framework for AI systems",
       "externalReferences": [
         {
@@ -2767,9 +2669,9 @@
         }
       ],
       "name": "credoai-lens",
-      "purl": "pkg:pypi/credoai-lens@0.1.6",
+      "purl": "pkg:pypi/credoai-lens@0.1.0",
       "type": "library",
-      "version": "0.1.6"
+      "version": "0.1.0"
     },
     {
       "bom-ref": "cryptography==43.0.3",
@@ -2971,7 +2873,7 @@
       "version": "11.6.0"
     },
     {
-      "bom-ref": "databricks-sdk==0.73.0",
+      "bom-ref": "databricks-sdk==0.74.0",
       "description": "Databricks SDK for Python (Beta)",
       "externalReferences": [
         {
@@ -2989,9 +2891,9 @@
         }
       ],
       "name": "databricks-sdk",
-      "purl": "pkg:pypi/databricks-sdk@0.73.0",
+      "purl": "pkg:pypi/databricks-sdk@0.74.0",
       "type": "library",
-      "version": "0.73.0"
+      "version": "0.74.0"
     },
     {
       "bom-ref": "datasets==3.6.0",
@@ -3022,7 +2924,7 @@
       "version": "3.6.0"
     },
     {
-      "bom-ref": "debugpy==1.8.17",
+      "bom-ref": "debugpy==1.8.18",
       "description": "An implementation of the Debug Adapter Protocol for Python",
       "externalReferences": [
         {
@@ -3045,9 +2947,9 @@
         }
       ],
       "name": "debugpy",
-      "purl": "pkg:pypi/debugpy@1.8.17",
+      "purl": "pkg:pypi/debugpy@1.8.18",
       "type": "library",
-      "version": "1.8.17"
+      "version": "1.8.18"
     },
     {
       "bom-ref": "decorator==5.2.1",
@@ -4013,7 +3915,7 @@
       "version": "0.13.0"
     },
     {
-      "bom-ref": "fastapi==0.124.0",
+      "bom-ref": "fastapi==0.124.2",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "externalReferences": [
         {
@@ -4051,9 +3953,9 @@
         }
       ],
       "name": "fastapi",
-      "purl": "pkg:pypi/fastapi@0.124.0",
+      "purl": "pkg:pypi/fastapi@0.124.2",
       "type": "library",
-      "version": "0.124.0"
+      "version": "0.124.2"
     },
     {
       "bom-ref": "fastavro==1.12.1",
@@ -4510,7 +4412,7 @@
       "version": "2.0"
     },
     {
-      "bom-ref": "garak==0.12.0",
+      "bom-ref": "garak==0.13.2",
       "description": "LLM vulnerability scanner",
       "externalReferences": [
         {
@@ -4528,14 +4430,14 @@
         {
           "license": {
             "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: Apache Software License"
+            "id": "Apache-2.0"
           }
         }
       ],
       "name": "garak",
-      "purl": "pkg:pypi/garak@0.12.0",
+      "purl": "pkg:pypi/garak@0.13.2",
       "type": "library",
-      "version": "0.12.0"
+      "version": "0.13.2"
     },
     {
       "bom-ref": "gcsfs==2025.3.0",
@@ -4559,64 +4461,6 @@
       "purl": "pkg:pypi/gcsfs@2025.3.0",
       "type": "library",
       "version": "2025.3.0"
-    },
-    {
-      "bom-ref": "giskard==2.7.0",
-      "description": "The testing framework dedicated to ML models, from tabular to LLMs",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://docs.giskard.ai/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Bug Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/Giskard-AI/giskard/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Discord",
-          "type": "other",
-          "url": "https://discord.gg/ABvfpbu69R"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Mastodon",
-          "type": "other",
-          "url": "https://fosstodon.org/@Giskard"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source Code",
-          "type": "other",
-          "url": "https://github.com/Giskard-AI/giskard"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Twitter",
-          "type": "other",
-          "url": "https://twitter.com/giskard_ai"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Linkedin",
-          "type": "other",
-          "url": "https://www.linkedin.com/company/giskard-ai"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://giskard.ai"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: Apache Software License"
-          }
-        }
-      ],
-      "name": "giskard",
-      "purl": "pkg:pypi/giskard@2.7.0",
-      "type": "library",
-      "version": "2.7.0"
     },
     {
       "bom-ref": "gitdb==4.0.12",
@@ -4797,7 +4641,7 @@
       "version": "2.5.0"
     },
     {
-      "bom-ref": "google-cloud-storage==3.6.0",
+      "bom-ref": "google-cloud-storage==3.7.0",
       "description": "Google Cloud Storage API client library",
       "externalReferences": [
         {
@@ -4815,9 +4659,9 @@
         }
       ],
       "name": "google-cloud-storage",
-      "purl": "pkg:pypi/google-cloud-storage@3.6.0",
+      "purl": "pkg:pypi/google-cloud-storage@3.7.0",
       "type": "library",
-      "version": "3.6.0"
+      "version": "3.7.0"
     },
     {
       "bom-ref": "google-cloud-translate==3.23.0",
@@ -5238,6 +5082,49 @@
       "version": "1.9.0"
     },
     {
+      "bom-ref": "gunicorn==23.0.0",
+      "description": "WSGI HTTP Server for UNIX",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata Project-URL: Documentation",
+          "type": "documentation",
+          "url": "https://docs.gunicorn.org"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Issue tracker",
+          "type": "issue-tracker",
+          "url": "https://github.com/benoitc/gunicorn/issues"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Source code",
+          "type": "other",
+          "url": "https://github.com/benoitc/gunicorn"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Changelog",
+          "type": "release-notes",
+          "url": "https://docs.gunicorn.org/en/stable/news.html"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Homepage",
+          "type": "website",
+          "url": "https://gunicorn.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "gunicorn",
+      "purl": "pkg:pypi/gunicorn@23.0.0",
+      "type": "library",
+      "version": "23.0.0"
+    },
+    {
       "bom-ref": "h11==0.16.0",
       "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1",
       "externalReferences": [
@@ -5261,32 +5148,42 @@
       "version": "0.16.0"
     },
     {
-      "bom-ref": "htmlmin==0.1.12",
-      "description": "An HTML Minifier",
+      "bom-ref": "hf-xet==1.2.0",
+      "description": "Fast transfer of large files with the Hugging Face Hub.",
       "externalReferences": [
         {
-          "comment": "from packaging metadata: Download-URL",
-          "type": "distribution",
-          "url": "https://github.com/mankyd/htmlmin"
+          "comment": "from packaging metadata Project-URL: Documentation",
+          "type": "documentation",
+          "url": "https://huggingface.co/docs/hub/en/storage-backends#using-xet-storage"
         },
         {
-          "comment": "from packaging metadata: Home-page",
+          "comment": "from packaging metadata Project-URL: Issues",
+          "type": "issue-tracker",
+          "url": "https://github.com/huggingface/xet-core/issues"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Repository",
+          "type": "vcs",
+          "url": "https://github.com/huggingface/xet-core.git"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Homepage",
           "type": "website",
-          "url": "https://htmlmin.readthedocs.io/en/latest/"
+          "url": "https://github.com/huggingface/xet-core"
         }
       ],
       "licenses": [
         {
           "license": {
             "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: BSD License"
+            "id": "Apache-2.0"
           }
         }
       ],
-      "name": "htmlmin",
-      "purl": "pkg:pypi/htmlmin@0.1.12",
+      "name": "hf-xet",
+      "purl": "pkg:pypi/hf-xet@1.2.0",
       "type": "library",
-      "version": "0.1.12"
+      "version": "1.2.0"
     },
     {
       "bom-ref": "httpcore==1.0.9",
@@ -5530,12 +5427,12 @@
       "version": "3.11"
     },
     {
-      "bom-ref": "importlib-metadata==6.11.0",
+      "bom-ref": "importlib_metadata==8.7.0",
       "description": "Read metadata from Python packages",
       "externalReferences": [
         {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
+          "comment": "from packaging metadata Project-URL: Source",
+          "type": "other",
           "url": "https://github.com/python/importlib_metadata"
         }
       ],
@@ -5547,10 +5444,10 @@
           }
         }
       ],
-      "name": "importlib-metadata",
-      "purl": "pkg:pypi/importlib-metadata@6.11.0",
+      "name": "importlib_metadata",
+      "purl": "pkg:pypi/importlib-metadata@8.7.0",
       "type": "library",
-      "version": "6.11.0"
+      "version": "8.7.0"
     },
     {
       "bom-ref": "ipykernel==7.1.0",
@@ -5881,11 +5778,16 @@
       "version": "0.10.0"
     },
     {
-      "bom-ref": "joblib==1.1.1",
+      "bom-ref": "joblib==1.5.2",
       "description": "Lightweight pipelining with Python functions",
       "externalReferences": [
         {
-          "comment": "from packaging metadata: Home-page",
+          "comment": "from packaging metadata Project-URL: Source",
+          "type": "other",
+          "url": "https://github.com/joblib/joblib"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Homepage",
           "type": "website",
           "url": "https://joblib.readthedocs.io"
         }
@@ -5899,9 +5801,9 @@
         }
       ],
       "name": "joblib",
-      "purl": "pkg:pypi/joblib@1.1.1",
+      "purl": "pkg:pypi/joblib@1.5.2",
       "type": "library",
-      "version": "1.1.1"
+      "version": "1.5.2"
     },
     {
       "bom-ref": "json-api-doc==0.15.0",
@@ -6276,7 +6178,7 @@
       "version": "2.3.0"
     },
     {
-      "bom-ref": "jupyter_client==8.6.3",
+      "bom-ref": "jupyter_client==8.7.0",
       "description": "Jupyter protocol implementation and client libraries",
       "externalReferences": [
         {
@@ -6304,9 +6206,9 @@
         }
       ],
       "name": "jupyter_client",
-      "purl": "pkg:pypi/jupyter-client@8.6.3",
+      "purl": "pkg:pypi/jupyter-client@8.7.0",
       "type": "library",
-      "version": "8.6.3"
+      "version": "8.7.0"
     },
     {
       "bom-ref": "jupyter_core==5.9.1",
@@ -6864,7 +6766,7 @@
       "version": "1.0.9"
     },
     {
-      "bom-ref": "langsmith==0.4.56",
+      "bom-ref": "langsmith==0.4.59",
       "description": "Client library to connect to the LangSmith Observability and Evaluation Platform.",
       "externalReferences": [
         {
@@ -6892,9 +6794,9 @@
         }
       ],
       "name": "langsmith",
-      "purl": "pkg:pypi/langsmith@0.4.56",
+      "purl": "pkg:pypi/langsmith@0.4.59",
       "type": "library",
-      "version": "0.4.56"
+      "version": "0.4.59"
     },
     {
       "bom-ref": "lark==1.3.1",
@@ -7208,7 +7110,7 @@
       "version": "4.1.1"
     },
     {
-      "bom-ref": "matplotlib==3.10.7",
+      "bom-ref": "matplotlib==3.10.8",
       "description": "Python plotting package",
       "externalReferences": [
         {
@@ -7256,9 +7158,9 @@
         }
       ],
       "name": "matplotlib",
-      "purl": "pkg:pypi/matplotlib@3.10.7",
+      "purl": "pkg:pypi/matplotlib@3.10.8",
       "type": "library",
-      "version": "3.10.7"
+      "version": "3.10.8"
     },
     {
       "bom-ref": "matplotlib-inline==0.2.1",
@@ -7297,26 +7199,6 @@
       "purl": "pkg:pypi/mdurl@0.1.2",
       "type": "library",
       "version": "0.1.2"
-    },
-    {
-      "bom-ref": "missingno==0.5.2",
-      "description": "Missing data visualization module for Python.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Download-URL",
-          "type": "distribution",
-          "url": "https://github.com/ResidentMario/missingno/tarball/0.5.2"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/ResidentMario/missingno"
-        }
-      ],
-      "name": "missingno",
-      "purl": "pkg:pypi/missingno@0.5.2",
-      "type": "library",
-      "version": "0.5.2"
     },
     {
       "bom-ref": "mistralai==1.5.2",
@@ -7371,29 +7253,6 @@
       "purl": "pkg:pypi/mistune@3.1.4",
       "type": "library",
       "version": "3.1.4"
-    },
-    {
-      "bom-ref": "mixpanel==5.0.0",
-      "description": "Official Mixpanel library for Python",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/mixpanel/mixpanel-python"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "name": "mixpanel",
-      "purl": "pkg:pypi/mixpanel@5.0.0",
-      "type": "library",
-      "version": "5.0.0"
     },
     {
       "bom-ref": "mlflow==3.7.0",
@@ -7662,44 +7521,6 @@
       "purl": "pkg:pypi/multidict@6.7.0",
       "type": "library",
       "version": "6.7.0"
-    },
-    {
-      "bom-ref": "multimethod==2.0.2",
-      "description": "Multiple argument dispatching.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://coady.github.io/multimethod"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issues",
-          "type": "issue-tracker",
-          "url": "https://github.com/coady/multimethod/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/coady/multimethod/blob/main/CHANGELOG.md"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/coady/multimethod"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "name": "multimethod",
-      "purl": "pkg:pypi/multimethod@2.0.2",
-      "type": "library",
-      "version": "2.0.2"
     },
     {
       "bom-ref": "multiprocess==0.70.16",
@@ -8112,41 +7933,36 @@
       "version": "0.2.4"
     },
     {
-      "bom-ref": "numpy==1.26.4",
+      "bom-ref": "numpy==2.3.5",
       "description": "Fundamental package for array computing in Python",
       "externalReferences": [
         {
-          "comment": "from packaging metadata Project-URL: Download",
+          "comment": "from packaging metadata Project-URL: download",
           "type": "distribution",
           "url": "https://pypi.org/project/numpy/#files"
         },
         {
-          "comment": "from packaging metadata Project-URL: Documentation",
+          "comment": "from packaging metadata Project-URL: documentation",
           "type": "documentation",
           "url": "https://numpy.org/doc/"
         },
         {
-          "comment": "from packaging metadata Project-URL: Tracker",
+          "comment": "from packaging metadata Project-URL: tracker",
           "type": "issue-tracker",
           "url": "https://github.com/numpy/numpy/issues"
         },
         {
-          "comment": "from packaging metadata Project-URL: Source",
+          "comment": "from packaging metadata Project-URL: source",
           "type": "other",
           "url": "https://github.com/numpy/numpy"
         },
         {
-          "comment": "from packaging metadata Project-URL: Release notes",
+          "comment": "from packaging metadata Project-URL: release notes",
           "type": "other",
           "url": "https://numpy.org/doc/stable/release"
         },
         {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://numpy.org"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
+          "comment": "from packaging metadata Project-URL: homepage",
           "type": "website",
           "url": "https://numpy.org"
         }
@@ -8160,9 +7976,9 @@
         }
       ],
       "name": "numpy",
-      "purl": "pkg:pypi/numpy@1.26.4",
+      "purl": "pkg:pypi/numpy@2.3.5",
       "type": "library",
-      "version": "1.26.4"
+      "version": "2.3.5"
     },
     {
       "bom-ref": "nvdlib==0.8.3",
@@ -8186,6 +8002,355 @@
       "purl": "pkg:pypi/nvdlib@0.8.3",
       "type": "library",
       "version": "0.8.3"
+    },
+    {
+      "bom-ref": "nvidia-cublas-cu12==12.8.4.1",
+      "description": "CUBLAS native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cublas-cu12",
+      "purl": "pkg:pypi/nvidia-cublas-cu12@12.8.4.1",
+      "type": "library",
+      "version": "12.8.4.1"
+    },
+    {
+      "bom-ref": "nvidia-cuda-cupti-cu12==12.8.90",
+      "description": "CUDA profiling tools runtime libs.",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cuda-cupti-cu12",
+      "purl": "pkg:pypi/nvidia-cuda-cupti-cu12@12.8.90",
+      "type": "library",
+      "version": "12.8.90"
+    },
+    {
+      "bom-ref": "nvidia-cuda-nvrtc-cu12==12.8.93",
+      "description": "NVRTC native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cuda-nvrtc-cu12",
+      "purl": "pkg:pypi/nvidia-cuda-nvrtc-cu12@12.8.93",
+      "type": "library",
+      "version": "12.8.93"
+    },
+    {
+      "bom-ref": "nvidia-cuda-runtime-cu12==12.8.90",
+      "description": "CUDA Runtime native Libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cuda-runtime-cu12",
+      "purl": "pkg:pypi/nvidia-cuda-runtime-cu12@12.8.90",
+      "type": "library",
+      "version": "12.8.90"
+    },
+    {
+      "bom-ref": "nvidia-cudnn-cu12==9.10.2.21",
+      "description": "cuDNN runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cudnn-cu12",
+      "purl": "pkg:pypi/nvidia-cudnn-cu12@9.10.2.21",
+      "type": "library",
+      "version": "9.10.2.21"
+    },
+    {
+      "bom-ref": "nvidia-cufft-cu12==11.3.3.83",
+      "description": "CUFFT native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cufft-cu12",
+      "purl": "pkg:pypi/nvidia-cufft-cu12@11.3.3.83",
+      "type": "library",
+      "version": "11.3.3.83"
+    },
+    {
+      "bom-ref": "nvidia-cufile-cu12==1.13.1.3",
+      "description": "cuFile GPUDirect libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cufile-cu12",
+      "purl": "pkg:pypi/nvidia-cufile-cu12@1.13.1.3",
+      "type": "library",
+      "version": "1.13.1.3"
+    },
+    {
+      "bom-ref": "nvidia-curand-cu12==10.3.9.90",
+      "description": "CURAND native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-curand-cu12",
+      "purl": "pkg:pypi/nvidia-curand-cu12@10.3.9.90",
+      "type": "library",
+      "version": "10.3.9.90"
+    },
+    {
+      "bom-ref": "nvidia-cusolver-cu12==11.7.3.90",
+      "description": "CUDA solver native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cusolver-cu12",
+      "purl": "pkg:pypi/nvidia-cusolver-cu12@11.7.3.90",
+      "type": "library",
+      "version": "11.7.3.90"
+    },
+    {
+      "bom-ref": "nvidia-cusparse-cu12==12.5.8.93",
+      "description": "CUSPARSE native runtime libraries",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-cusparse-cu12",
+      "purl": "pkg:pypi/nvidia-cusparse-cu12@12.5.8.93",
+      "type": "library",
+      "version": "12.5.8.93"
+    },
+    {
+      "bom-ref": "nvidia-cusparselt-cu12==0.7.1",
+      "description": "NVIDIA cuSPARSELt",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cusparselt"
+        }
+      ],
+      "name": "nvidia-cusparselt-cu12",
+      "purl": "pkg:pypi/nvidia-cusparselt-cu12@0.7.1",
+      "type": "library",
+      "version": "0.7.1"
+    },
+    {
+      "bom-ref": "nvidia-nccl-cu12==2.27.5",
+      "description": "NVIDIA Collective Communication Library (NCCL) Runtime",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "BSD-3-Clause"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-nccl-cu12",
+      "purl": "pkg:pypi/nvidia-nccl-cu12@2.27.5",
+      "type": "library",
+      "version": "2.27.5"
+    },
+    {
+      "bom-ref": "nvidia-nvjitlink-cu12==12.8.93",
+      "description": "Nvidia JIT LTO Library",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-nvjitlink-cu12",
+      "purl": "pkg:pypi/nvidia-nvjitlink-cu12@12.8.93",
+      "type": "library",
+      "version": "12.8.93"
+    },
+    {
+      "bom-ref": "nvidia-nvshmem-cu12==3.3.20",
+      "description": "NVSHMEM creates a global address space that provides efficient and scalable communication for NVIDIA GPU clusters.",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "BSD-3-Clause"
+          }
+        },
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-nvshmem-cu12",
+      "purl": "pkg:pypi/nvidia-nvshmem-cu12@3.3.20",
+      "type": "library",
+      "version": "3.3.20"
+    },
+    {
+      "bom-ref": "nvidia-nvtx-cu12==12.8.90",
+      "description": "NVIDIA Tools Extension",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://developer.nvidia.com/cuda-zone"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "name": "License :: Other/Proprietary License"
+          }
+        }
+      ],
+      "name": "nvidia-nvtx-cu12",
+      "purl": "pkg:pypi/nvidia-nvtx-cu12@12.8.90",
+      "type": "library",
+      "version": "12.8.90"
     },
     {
       "bom-ref": "nvidia-riva-client==2.16.0",
@@ -8353,7 +8518,7 @@
       "version": "1.109.1"
     },
     {
-      "bom-ref": "opentelemetry-api==1.39.0",
+      "bom-ref": "opentelemetry-api==1.39.1",
       "description": "OpenTelemetry Python API",
       "externalReferences": [
         {
@@ -8376,12 +8541,12 @@
         }
       ],
       "name": "opentelemetry-api",
-      "purl": "pkg:pypi/opentelemetry-api@1.39.0",
+      "purl": "pkg:pypi/opentelemetry-api@1.39.1",
       "type": "library",
-      "version": "1.39.0"
+      "version": "1.39.1"
     },
     {
-      "bom-ref": "opentelemetry-proto==1.39.0",
+      "bom-ref": "opentelemetry-proto==1.39.1",
       "description": "OpenTelemetry Python Proto",
       "externalReferences": [
         {
@@ -8404,12 +8569,12 @@
         }
       ],
       "name": "opentelemetry-proto",
-      "purl": "pkg:pypi/opentelemetry-proto@1.39.0",
+      "purl": "pkg:pypi/opentelemetry-proto@1.39.1",
       "type": "library",
-      "version": "1.39.0"
+      "version": "1.39.1"
     },
     {
-      "bom-ref": "opentelemetry-sdk==1.39.0",
+      "bom-ref": "opentelemetry-sdk==1.39.1",
       "description": "OpenTelemetry Python SDK",
       "externalReferences": [
         {
@@ -8432,12 +8597,12 @@
         }
       ],
       "name": "opentelemetry-sdk",
-      "purl": "pkg:pypi/opentelemetry-sdk@1.39.0",
+      "purl": "pkg:pypi/opentelemetry-sdk@1.39.1",
       "type": "library",
-      "version": "1.39.0"
+      "version": "1.39.1"
     },
     {
-      "bom-ref": "opentelemetry-semantic-conventions==0.60b0",
+      "bom-ref": "opentelemetry-semantic-conventions==0.60b1",
       "description": "OpenTelemetry Semantic Conventions",
       "externalReferences": [
         {
@@ -8460,9 +8625,9 @@
         }
       ],
       "name": "opentelemetry-semantic-conventions",
-      "purl": "pkg:pypi/opentelemetry-semantic-conventions@0.60b0",
+      "purl": "pkg:pypi/opentelemetry-semantic-conventions@0.60b1",
       "type": "library",
-      "version": "0.60b0"
+      "version": "0.60b1"
     },
     {
       "bom-ref": "orjson==3.11.5",
@@ -8540,21 +8705,6 @@
       "purl": "pkg:pypi/ossfs@2025.5.0",
       "type": "library",
       "version": "2025.5.0"
-    },
-    {
-      "bom-ref": "overrides==7.7.0",
-      "description": "A decorator to automatically detect mismatch when overriding a method.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/mkorpela/overrides"
-        }
-      ],
-      "name": "overrides",
-      "purl": "pkg:pypi/overrides@7.7.0",
-      "type": "library",
-      "version": "7.7.0"
     },
     {
       "bom-ref": "packageurl-python==0.17.6",
@@ -8647,29 +8797,6 @@
       "version": "2.3.3"
     },
     {
-      "bom-ref": "pandas-profiling==3.2.0",
-      "description": "Generate profile report for pandas DataFrame",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/pandas-profiling/pandas-profiling"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pandas-profiling",
-      "purl": "pkg:pypi/pandas-profiling@3.2.0",
-      "type": "library",
-      "version": "3.2.0"
-    },
-    {
       "bom-ref": "pandocfilters==1.5.1",
       "description": "Utilities for writing pandoc filters in python",
       "externalReferences": [
@@ -8755,20 +8882,47 @@
       "version": "0.12.1"
     },
     {
-      "bom-ref": "phik==0.12.5",
-      "description": "Phi_K correlation analyzer library",
+      "bom-ref": "pexpect==4.9.0",
+      "description": "Pexpect allows easy control of interactive console applications.",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata Project-URL: Documentation",
+          "type": "documentation",
+          "url": "https://pexpect.readthedocs.io/"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Bug Tracker",
+          "type": "issue-tracker",
+          "url": "https://github.com/pexpect/pexpect/issues"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: Source Code",
+          "type": "other",
+          "url": "https://github.com/pexpect/pexpect"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: History",
+          "type": "other",
+          "url": "https://pexpect.readthedocs.io/en/stable/history.html"
+        },
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://pexpect.readthedocs.io/"
+        }
+      ],
       "licenses": [
         {
           "license": {
             "acknowledgement": "declared",
-            "id": "MIT"
+            "id": "ISC"
           }
         }
       ],
-      "name": "phik",
-      "purl": "pkg:pypi/phik@0.12.5",
+      "name": "pexpect",
+      "purl": "pkg:pypi/pexpect@4.9.0",
       "type": "library",
-      "version": "0.12.5"
+      "version": "4.9.0"
     },
     {
       "bom-ref": "pillow==12.0.0",
@@ -9124,6 +9278,29 @@
       "purl": "pkg:pypi/psutil@7.1.3",
       "type": "library",
       "version": "7.1.3"
+    },
+    {
+      "bom-ref": "ptyprocess==0.7.0",
+      "description": "Run a subprocess in a pseudo terminal",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://github.com/pexpect/ptyprocess"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "ptyprocess",
+      "purl": "pkg:pypi/ptyprocess@0.7.0",
+      "type": "library",
+      "version": "0.7.0"
     },
     {
       "bom-ref": "pure_eval==0.2.3",
@@ -9681,49 +9858,6 @@
       "version": "1.11.0"
     },
     {
-      "bom-ref": "pyreadline3==3.5.4",
-      "description": "A python implementation of GNU readline.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://github.com/pyreadline3/pyreadline3"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issues",
-          "type": "issue-tracker",
-          "url": "https://github.com/pyreadline3/pyreadline3/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/pyreadline3/pyreadline3/blob/master/doc/ChangeLog"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Repository",
-          "type": "vcs",
-          "url": "https://github.com/pyreadline3/pyreadline3.git"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/pyreadline3/pyreadline3"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: BSD License"
-          }
-        }
-      ],
-      "name": "pyreadline3",
-      "purl": "pkg:pypi/pyreadline3@3.5.4",
-      "type": "library",
-      "version": "3.5.4"
-    },
-    {
       "bom-ref": "python-dateutil==2.9.0.post0",
       "description": "Extensions to the standard Python datetime module",
       "externalReferences": [
@@ -9814,13 +9948,13 @@
       "version": "4.0.0"
     },
     {
-      "bom-ref": "python-magic-bin==0.4.14",
-      "description": "File type identification using libmagic binary package",
+      "bom-ref": "python-magic==0.4.27",
+      "description": "File type identification using libmagic",
       "externalReferences": [
         {
           "comment": "from packaging metadata: Home-page",
           "type": "website",
-          "url": "http://github.com/julian-r/python-magic"
+          "url": "http://github.com/ahupp/python-magic"
         }
       ],
       "licenses": [
@@ -9831,10 +9965,10 @@
           }
         }
       ],
-      "name": "python-magic-bin",
-      "purl": "pkg:pypi/python-magic-bin@0.4.14",
+      "name": "python-magic",
+      "purl": "pkg:pypi/python-magic@0.4.27",
       "type": "library",
-      "version": "0.4.14"
+      "version": "0.4.27"
     },
     {
       "bom-ref": "python-slugify==8.0.4",
@@ -9909,70 +10043,6 @@
       "purl": "pkg:pypi/pytz@2025.2",
       "type": "library",
       "version": "2025.2"
-    },
-    {
-      "bom-ref": "pywin32==311",
-      "description": "Python for Window Extensions",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Docs",
-          "type": "documentation",
-          "url": "https://mhammond.github.io/pywin32/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Support Requests",
-          "type": "other",
-          "url": "https://github.com/mhammond/pywin32/discussions"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Bugs",
-          "type": "other",
-          "url": "https://github.com/mhammond/pywin32/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Mailing List",
-          "type": "other",
-          "url": "https://mail.python.org/mailman/listinfo/python-win32"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changes",
-          "type": "release-notes",
-          "url": "https://github.com/mhammond/pywin32/blob/main/CHANGES.txt"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/mhammond/pywin32"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "Python-2.0"
-          }
-        }
-      ],
-      "name": "pywin32",
-      "purl": "pkg:pypi/pywin32@311",
-      "type": "library",
-      "version": "311"
-    },
-    {
-      "bom-ref": "pywinpty==3.0.2",
-      "description": "Pseudo terminal support for Windows from Python.",
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pywinpty",
-      "purl": "pkg:pypi/pywinpty@3.0.2",
-      "type": "library",
-      "version": "3.0.2"
     },
     {
       "bom-ref": "pyzmq==27.1.0",
@@ -10651,79 +10721,74 @@
       "version": "0.0.16"
     },
     {
-      "bom-ref": "scikit-learn==1.3.0",
+      "bom-ref": "scikit-learn==1.8.0",
       "description": "A set of python modules for machine learning and data mining",
       "externalReferences": [
         {
-          "comment": "from packaging metadata: Download-URL",
+          "comment": "from packaging metadata Project-URL: download",
           "type": "distribution",
           "url": "https://pypi.org/project/scikit-learn/#files"
         },
         {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://scikit-learn.org/stable/documentation.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Bug Tracker",
+          "comment": "from packaging metadata Project-URL: tracker",
           "type": "issue-tracker",
           "url": "https://github.com/scikit-learn/scikit-learn/issues"
         },
         {
-          "comment": "from packaging metadata Project-URL: Source Code",
+          "comment": "from packaging metadata Project-URL: source",
           "type": "other",
           "url": "https://github.com/scikit-learn/scikit-learn"
         },
         {
-          "comment": "from packaging metadata: Home-page",
+          "comment": "from packaging metadata Project-URL: release notes",
+          "type": "other",
+          "url": "https://scikit-learn.org/stable/whats_new"
+        },
+        {
+          "comment": "from packaging metadata Project-URL: homepage",
           "type": "website",
-          "url": "http://scikit-learn.org"
+          "url": "https://scikit-learn.org"
         }
       ],
       "licenses": [
         {
           "license": {
             "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: BSD License"
+            "id": "BSD-3-Clause"
           }
         }
       ],
       "name": "scikit-learn",
-      "purl": "pkg:pypi/scikit-learn@1.3.0",
+      "purl": "pkg:pypi/scikit-learn@1.8.0",
       "type": "library",
-      "version": "1.3.0"
+      "version": "1.8.0"
     },
     {
-      "bom-ref": "scipy==1.13.1",
+      "bom-ref": "scipy==1.15.3",
       "description": "Fundamental algorithms for scientific computing in Python",
       "externalReferences": [
         {
-          "comment": "from packaging metadata Project-URL: Download",
+          "comment": "from packaging metadata Project-URL: download",
           "type": "distribution",
           "url": "https://github.com/scipy/scipy/releases"
         },
         {
-          "comment": "from packaging metadata Project-URL: Documentation",
+          "comment": "from packaging metadata Project-URL: documentation",
           "type": "documentation",
           "url": "https://docs.scipy.org/doc/scipy/"
         },
         {
-          "comment": "from packaging metadata Project-URL: Tracker",
+          "comment": "from packaging metadata Project-URL: tracker",
           "type": "issue-tracker",
           "url": "https://github.com/scipy/scipy/issues"
         },
         {
-          "comment": "from packaging metadata Project-URL: Source",
+          "comment": "from packaging metadata Project-URL: source",
           "type": "other",
           "url": "https://github.com/scipy/scipy"
         },
         {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://scipy.org/"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
+          "comment": "from packaging metadata Project-URL: homepage",
           "type": "website",
           "url": "https://scipy.org/"
         }
@@ -10737,9 +10802,9 @@
         }
       ],
       "name": "scipy",
-      "purl": "pkg:pypi/scipy@1.13.1",
+      "purl": "pkg:pypi/scipy@1.15.3",
       "type": "library",
-      "version": "1.13.1"
+      "version": "1.15.3"
     },
     {
       "bom-ref": "scmrepo==3.5.9",
@@ -11420,21 +11485,6 @@
       "version": "0.9.0"
     },
     {
-      "bom-ref": "tangled-up-in-unicode==0.2.0",
-      "description": "Access to the Unicode Character Database (UCD)",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/dylan-profiler/tangled-up-in-unicode"
-        }
-      ],
-      "name": "tangled-up-in-unicode",
-      "purl": "pkg:pypi/tangled-up-in-unicode@0.2.0",
-      "type": "library",
-      "version": "0.2.0"
-    },
-    {
       "bom-ref": "tenacity==9.1.2",
       "description": "Retry code until it succeeds",
       "externalReferences": [
@@ -11744,7 +11794,7 @@
       "version": "2.9.1"
     },
     {
-      "bom-ref": "tornado==6.5.2",
+      "bom-ref": "tornado==6.5.3",
       "description": "Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.",
       "externalReferences": [
         {
@@ -11773,9 +11823,9 @@
         }
       ],
       "name": "tornado",
-      "purl": "pkg:pypi/tornado@6.5.2",
+      "purl": "pkg:pypi/tornado@6.5.3",
       "type": "library",
-      "version": "6.5.2"
+      "version": "6.5.3"
     },
     {
       "bom-ref": "tqdm==4.67.1",
@@ -11894,6 +11944,29 @@
       "purl": "pkg:pypi/transformers@4.56.2",
       "type": "library",
       "version": "4.56.2"
+    },
+    {
+      "bom-ref": "triton==3.5.1",
+      "description": "A language and compiler for custom Deep Learning operations",
+      "externalReferences": [
+        {
+          "comment": "from packaging metadata: Home-page",
+          "type": "website",
+          "url": "https://github.com/triton-lang/triton/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "acknowledgement": "declared",
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "triton",
+      "purl": "pkg:pypi/triton@3.5.1",
+      "type": "library",
+      "version": "3.5.1"
     },
     {
       "bom-ref": "typer==0.20.0",
@@ -12254,7 +12327,7 @@
       "version": "4.2.0"
     },
     {
-      "bom-ref": "urllib3==2.6.1",
+      "bom-ref": "urllib3==2.6.2",
       "description": "HTTP library with thread-safe connection pooling, file post, and more.",
       "externalReferences": [
         {
@@ -12287,9 +12360,9 @@
         }
       ],
       "name": "urllib3",
-      "purl": "pkg:pypi/urllib3@2.6.1",
+      "purl": "pkg:pypi/urllib3@2.6.2",
       "type": "library",
-      "version": "2.6.1"
+      "version": "2.6.2"
     },
     {
       "bom-ref": "uuid_utils==0.12.0",
@@ -12392,27 +12465,6 @@
       "version": "5.1.0"
     },
     {
-      "bom-ref": "visions==0.7.4",
-      "description": "Visions",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/dylan-profiler/visions"
-        }
-      ],
-      "name": "visions",
-      "properties": [
-        {
-          "name": "cdx:python:package:required-extra",
-          "value": "type-image-path"
-        }
-      ],
-      "purl": "pkg:pypi/visions@0.7.4",
-      "type": "library",
-      "version": "0.7.4"
-    },
-    {
       "bom-ref": "voluptuous==0.15.2",
       "description": "Python data validation library",
       "externalReferences": [
@@ -12445,44 +12497,6 @@
       "purl": "pkg:pypi/voluptuous@0.15.2",
       "type": "library",
       "version": "0.15.2"
-    },
-    {
-      "bom-ref": "waitress==3.0.2",
-      "description": "Waitress WSGI server",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://docs.pylonsproject.org/projects/waitress/en/latest/index.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issue Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/Pylons/waitress/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://docs.pylonsproject.org/projects/waitress/en/latest/index.html#change-history"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/Pylons/waitress"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "acknowledgement": "declared",
-            "name": "License :: OSI Approved :: Zope Public License"
-          }
-        }
-      ],
-      "name": "waitress",
-      "purl": "pkg:pypi/waitress@3.0.2",
-      "type": "library",
-      "version": "3.0.2"
     },
     {
       "bom-ref": "wavedrom==2.0.3.post3",
@@ -13064,12 +13078,11 @@
     {
       "dependsOn": [
         "Jinja2==3.1.6",
-        "MarkupSafe==2.1.5",
+        "MarkupSafe==3.0.3",
         "Werkzeug==3.1.4",
-        "asgiref==3.11.0",
         "blinker==1.9.0",
         "click==8.3.1",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "itsdangerous==2.2.0",
         "python-dotenv==1.2.1"
       ],
@@ -13085,23 +13098,14 @@
     },
     {
       "dependsOn": [
-        "PyWavelets==1.9.0",
-        "numpy==1.26.4",
-        "pillow==12.0.0",
-        "scipy==1.13.1"
-      ],
-      "ref": "ImageHash==4.3.2"
-    },
-    {
-      "dependsOn": [
-        "MarkupSafe==2.1.5",
+        "MarkupSafe==3.0.3",
         "babel==2.17.0"
       ],
       "ref": "Jinja2==3.1.6"
     },
     {
       "dependsOn": [
-        "MarkupSafe==2.1.5",
+        "MarkupSafe==3.0.3",
         "babel==2.17.0"
       ],
       "ref": "Mako==1.3.10"
@@ -13113,7 +13117,7 @@
       "ref": "Markdown==3.10"
     },
     {
-      "ref": "MarkupSafe==2.1.5"
+      "ref": "MarkupSafe==3.0.3"
     },
     {
       "dependsOn": [
@@ -13138,12 +13142,6 @@
       "ref": "PyJWT==2.10.1"
     },
     {
-      "dependsOn": [
-        "numpy==1.26.4"
-      ],
-      "ref": "PyWavelets==1.9.0"
-    },
-    {
       "ref": "PyYAML==6.0.3"
     },
     {
@@ -13154,28 +13152,25 @@
     },
     {
       "dependsOn": [
-        "numpy==1.26.4"
+        "numpy==2.3.5"
       ],
       "ref": "RapidFuzz==3.14.3"
     },
     {
       "dependsOn": [
         "greenlet==3.3.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "mypy==1.19.0",
         "typing_extensions==4.15.0"
       ],
-      "ref": "SQLAlchemy==2.0.44"
+      "ref": "SQLAlchemy==2.0.45"
     },
     {
-      "dependsOn": [
-        "pywin32==311"
-      ],
       "ref": "Send2Trash==1.8.3"
     },
     {
       "dependsOn": [
-        "MarkupSafe==2.1.5"
+        "MarkupSafe==3.0.3"
       ],
       "ref": "Werkzeug==3.1.4"
     },
@@ -13187,14 +13182,14 @@
         "PyYAML==6.0.3",
         "datasets==3.6.0",
         "huggingface-hub==0.36.0",
-        "matplotlib==3.10.7",
-        "numpy==1.26.4",
+        "matplotlib==3.10.8",
+        "numpy==2.3.5",
         "packaging==25.0",
         "psutil==7.1.3",
         "rich==14.2.0",
         "safetensors==0.7.0",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3",
         "torch==2.9.1",
         "tqdm==4.67.1",
         "transformers==4.56.2"
@@ -13205,7 +13200,7 @@
       "dependsOn": [
         "aiohttp==3.13.2",
         "arrow==1.4.0",
-        "azure-core==1.36.0",
+        "azure-core==1.37.0",
         "azure-datalake-store==0.0.53",
         "azure-identity==1.25.1",
         "azure-storage-blob==12.27.1",
@@ -13273,7 +13268,7 @@
     {
       "dependsOn": [
         "Mako==1.3.10",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "tomli==2.3.0",
         "typing_extensions==4.15.0",
         "tzdata==2025.2"
@@ -13325,6 +13320,7 @@
     {
       "dependsOn": [
         "mypy==1.19.0",
+        "pexpect==4.9.0",
         "wheel==0.45.1"
       ],
       "ref": "argcomplete==3.6.3"
@@ -13350,13 +13346,6 @@
       "ref": "arrow==1.4.0"
     },
     {
-      "dependsOn": [
-        "mypy==1.19.0",
-        "typing_extensions==4.15.0"
-      ],
-      "ref": "asgiref==3.11.0"
-    },
-    {
       "ref": "asttokens==3.0.1"
     },
     {
@@ -13370,7 +13359,6 @@
         "bcrypt==5.0.0",
         "cryptography==43.0.3",
         "pyOpenSSL==24.2.1",
-        "pywin32==311",
         "typing_extensions==4.15.0"
       ],
       "ref": "asyncssh==2.21.1"
@@ -13393,11 +13381,11 @@
     {
       "dependsOn": [
         "aiohttp==3.13.2",
-        "opentelemetry-api==1.39.0",
+        "opentelemetry-api==1.39.1",
         "requests==2.32.5",
         "typing_extensions==4.15.0"
       ],
-      "ref": "azure-core==1.36.0"
+      "ref": "azure-core==1.37.0"
     },
     {
       "dependsOn": [
@@ -13409,7 +13397,7 @@
     },
     {
       "dependsOn": [
-        "azure-core==1.36.0",
+        "azure-core==1.37.0",
         "cryptography==43.0.3",
         "msal-extensions==1.3.1",
         "msal==1.34.0",
@@ -13419,7 +13407,7 @@
     },
     {
       "dependsOn": [
-        "azure-core==1.36.0",
+        "azure-core==1.37.0",
         "cryptography==43.0.3",
         "isodate==0.7.2",
         "typing_extensions==4.15.0"
@@ -13516,7 +13504,7 @@
       "dependsOn": [
         "jmespath==0.10.0",
         "python-dateutil==2.9.0.post0",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "botocore==1.41.5"
     },
@@ -13535,13 +13523,13 @@
         "click==8.3.1",
         "cryptography==43.0.3",
         "exceptiongroup==1.3.1",
-        "google-cloud-storage==3.6.0",
+        "google-cloud-storage==3.7.0",
         "grpcio==1.76.0",
         "kombu==5.6.1",
         "pydantic==2.12.5",
         "python-dateutil==2.9.0.post0",
         "tzlocal==5.3.1",
-        "urllib3==2.6.1",
+        "urllib3==2.6.2",
         "vine==5.1.0",
         "zstandard==0.25.0"
       ],
@@ -13594,10 +13582,9 @@
     {
       "dependsOn": [
         "attrs==25.4.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "mypy==1.19.0",
         "pyperclip==1.11.0",
-        "pyreadline3==3.5.4",
         "typing_extensions==4.15.0",
         "wcwidth==0.2.14"
       ],
@@ -13605,14 +13592,17 @@
     },
     {
       "dependsOn": [
-        "aiohttp==3.13.2",
-        "backoff==2.2.1",
         "fastavro==1.12.1",
-        "importlib-metadata==6.11.0",
+        "httpx-sse==0.4.0",
+        "httpx==0.28.1",
+        "pydantic==2.12.5",
+        "pydantic_core==2.41.5",
         "requests==2.32.5",
-        "urllib3==2.6.1"
+        "tokenizers==0.22.1",
+        "types-requests==2.32.4.20250913",
+        "typing_extensions==4.15.0"
       ],
-      "ref": "cohere==4.57"
+      "ref": "cohere==5.20.0"
     },
     {
       "ref": "colorama==0.4.6"
@@ -13625,9 +13615,9 @@
     },
     {
       "dependsOn": [
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mypy==1.19.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pillow==12.0.0"
       ],
       "ref": "contourpy==1.3.3"
@@ -13643,21 +13633,19 @@
         "google-api-python-client==2.187.0",
         "ipykernel==7.1.0",
         "ipywidgets==8.1.8",
-        "joblib==1.1.1",
+        "joblib==1.5.2",
         "json-api-doc==0.15.0",
         "jupyterlab==4.5.0",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "nest-asyncio==1.6.0",
-        "pandas-profiling==3.2.0",
         "prompt_toolkit==3.0.52",
         "python-dotenv==1.2.1",
         "requests==2.32.5",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
         "seaborn==0.13.2",
         "transformers==4.56.2"
       ],
-      "ref": "credoai-lens==0.1.6"
+      "ref": "credoai-lens==0.1.0"
     },
     {
       "dependsOn": [
@@ -13672,7 +13660,7 @@
     {
       "dependsOn": [
         "ipython==9.8.0",
-        "matplotlib==3.10.7"
+        "matplotlib==3.10.8"
       ],
       "ref": "cycler==0.12.1"
     },
@@ -13712,12 +13700,12 @@
         "requests==2.32.5",
         "wheel==0.45.1"
       ],
-      "ref": "databricks-sdk==0.73.0"
+      "ref": "databricks-sdk==0.74.0"
     },
     {
       "dependsOn": [
         "PyYAML==6.0.3",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "absl-py==2.3.1",
         "aiohttp==3.13.2",
         "decorator==5.2.1",
@@ -13725,9 +13713,9 @@
         "filelock==3.20.0",
         "fsspec==2025.3.0",
         "huggingface-hub==0.36.0",
-        "joblib==1.1.1",
+        "joblib==1.5.2",
         "multiprocess==0.70.16",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "packaging==25.0",
         "pandas==2.3.3",
         "pillow==12.0.0",
@@ -13745,7 +13733,7 @@
       "ref": "datasets==3.6.0"
     },
     {
-      "ref": "debugpy==1.8.17"
+      "ref": "debugpy==1.8.18"
     },
     {
       "ref": "decorator==5.2.1"
@@ -13761,7 +13749,7 @@
     },
     {
       "dependsOn": [
-        "numpy==1.26.4"
+        "numpy==2.3.5"
       ],
       "ref": "dictdiffer==0.9.0"
     },
@@ -13776,9 +13764,8 @@
     },
     {
       "dependsOn": [
-        "pywin32==311",
         "requests==2.32.5",
-        "urllib3==2.6.1",
+        "urllib3==2.6.2",
         "websocket-client==1.9.0"
       ],
       "ref": "docker==7.1.0"
@@ -13799,7 +13786,7 @@
         "mypy==1.19.0",
         "rich==14.2.0",
         "typing_extensions==4.15.0",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "dulwich==0.24.10"
     },
@@ -13812,7 +13799,6 @@
         "filelock==3.20.0",
         "knack==0.13.0",
         "mypy==1.19.0",
-        "pywin32==311",
         "types-requests==2.32.4.20250913",
         "wheel==0.45.1"
       ],
@@ -13842,7 +13828,6 @@
         "dvc==3.64.2",
         "filelock==3.20.0",
         "mypy==1.19.0",
-        "pywin32==311",
         "types-requests==2.32.4.20250913",
         "wheel==0.45.1"
       ],
@@ -13852,7 +13837,7 @@
       "dependsOn": [
         "dvc==3.64.2",
         "gcsfs==2025.3.0",
-        "google-cloud-storage==3.6.0",
+        "google-cloud-storage==3.7.0",
         "mypy==1.19.0"
       ],
       "ref": "dvc-gs==3.0.2"
@@ -13864,7 +13849,6 @@
         "filelock==3.20.0",
         "fsspec==2025.3.0",
         "mypy==1.19.0",
-        "pywin32==311",
         "types-requests==2.32.4.20250913",
         "wheel==0.45.1"
       ],
@@ -13895,7 +13879,6 @@
         "filelock==3.20.0",
         "mypy==1.19.0",
         "ossfs==2025.5.0",
-        "pywin32==311",
         "types-requests==2.32.4.20250913",
         "wheel==0.45.1"
       ],
@@ -13904,7 +13887,7 @@
     {
       "dependsOn": [
         "flatten-dict==0.4.2",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mypy==1.19.0",
         "tabulate==0.9.0"
       ],
@@ -13944,7 +13927,6 @@
         "funcy==2.0",
         "kombu==5.6.1",
         "mypy==1.19.0",
-        "pywin32==311",
         "shortuuid==1.0.13"
       ],
       "ref": "dvc-task==0.40.2"
@@ -13965,7 +13947,6 @@
         "filelock==3.20.0",
         "fsspec==2025.3.0",
         "mypy==1.19.0",
-        "pywin32==311",
         "types-requests==2.32.4.20250913",
         "wheel==0.45.1"
       ],
@@ -13973,7 +13954,7 @@
     },
     {
       "dependsOn": [
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "attrs==25.4.0",
         "beautifulsoup4==4.14.3",
         "celery==5.6.0",
@@ -14018,7 +13999,6 @@
         "pydot==4.0.1",
         "pygtrie==2.5.0",
         "pyparsing==3.2.5",
-        "pywin32==311",
         "requests==2.32.5",
         "rich==14.2.0",
         "ruamel.yaml==0.18.16",
@@ -14063,10 +14043,10 @@
     {
       "dependsOn": [
         "narwhals==2.13.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1"
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3"
       ],
       "ref": "fairlearn==0.13.0"
     },
@@ -14084,7 +14064,7 @@
         "typing_extensions==4.15.0",
         "uvicorn==0.38.0"
       ],
-      "ref": "fastapi==0.124.0"
+      "ref": "fastapi==0.124.2"
     },
     {
       "dependsOn": [
@@ -14114,7 +14094,7 @@
     },
     {
       "dependsOn": [
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "six==1.17.0"
       ],
       "ref": "flatten-dict==0.4.2"
@@ -14129,8 +14109,8 @@
     {
       "dependsOn": [
         "lxml==6.0.2",
-        "matplotlib==3.10.7",
-        "scipy==1.13.1",
+        "matplotlib==3.10.8",
+        "scipy==1.15.3",
         "sympy==1.14.0"
       ],
       "ref": "fonttools==4.61.0"
@@ -14146,11 +14126,11 @@
         "accelerate==1.12.0",
         "aiohttp==3.13.2",
         "black==25.12.0",
-        "fastapi==0.124.0",
+        "fastapi==0.124.2",
         "httpx==0.28.1",
         "markdown2==2.5.4",
         "nh3==0.3.2",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "openai==1.109.1",
         "prompt_toolkit==3.0.52",
         "protobuf==6.33.2",
@@ -14174,14 +14154,14 @@
         "aiohttp==3.13.2",
         "cloudpickle==3.1.2",
         "gcsfs==2025.3.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
         "pyarrow==22.0.0",
         "pygit2==1.19.0",
         "requests==2.32.5",
         "s3fs==2025.3.0",
         "tqdm==4.67.1",
-        "urllib3==2.6.1",
+        "urllib3==2.6.2",
         "yarl==1.22.0",
         "zstandard==0.25.0"
       ],
@@ -14207,7 +14187,7 @@
         "base2048==0.1.3",
         "black==25.12.0",
         "cmd2==2.4.3",
-        "cohere==4.57",
+        "cohere==5.20.0",
         "colorama==0.4.6",
         "datasets==3.6.0",
         "deepl==1.17.0",
@@ -14226,14 +14206,14 @@
         "mistralai==1.5.2",
         "nemollm==0.3.5",
         "nltk==3.9.2",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "nvidia-riva-client==2.16.0",
         "ollama==0.6.1",
         "openai==1.109.1",
         "pillow==12.0.0",
-        "python-magic-bin==0.4.14",
+        "python-magic==0.4.27",
         "replicate==1.0.7",
-        "scipy==1.13.1",
+        "scipy==1.15.3",
         "sentencepiece==0.2.1",
         "stdlibs==2025.10.28",
         "tiktoken==0.12.0",
@@ -14244,7 +14224,7 @@
         "xdg-base-dirs==6.0.2",
         "zalgolib==0.2.2"
       ],
-      "ref": "garak==0.12.0"
+      "ref": "garak==0.13.2"
     },
     {
       "dependsOn": [
@@ -14254,43 +14234,10 @@
         "fsspec==2025.3.0",
         "google-auth-oauthlib==1.2.3",
         "google-auth==2.41.1",
-        "google-cloud-storage==3.6.0",
+        "google-cloud-storage==3.7.0",
         "requests==2.32.5"
       ],
       "ref": "gcsfs==2025.3.0"
-    },
-    {
-      "dependsOn": [
-        "Jinja2==3.1.6",
-        "Markdown==3.10",
-        "PyYAML==6.0.3",
-        "chardet==5.2.0",
-        "click==8.3.1",
-        "cloudpickle==3.1.2",
-        "colorama==0.4.6",
-        "docker==7.1.0",
-        "griffe==0.48.0",
-        "langdetect==1.0.9",
-        "mixpanel==5.0.0",
-        "mlflow-skinny==3.7.0",
-        "numpy==1.26.4",
-        "openai==1.109.1",
-        "packaging==25.0",
-        "pandas==2.3.3",
-        "psutil==7.1.3",
-        "pycryptodome==3.23.0",
-        "pydantic==2.12.5",
-        "requests-toolbelt==1.0.0",
-        "requests==2.32.5",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
-        "setuptools==80.9.0",
-        "tenacity==9.1.2",
-        "typing_extensions==4.15.0",
-        "xxhash==3.6.0",
-        "zstandard==0.25.0"
-      ],
-      "ref": "giskard==2.7.0"
     },
     {
       "dependsOn": [
@@ -14304,7 +14251,7 @@
         "googleapis-common-protos==1.72.0",
         "grpcio-status==1.76.0",
         "grpcio==1.76.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "proto-plus==1.26.1",
         "protobuf==6.33.2",
         "requests==2.32.5"
@@ -14350,7 +14297,7 @@
         "pyasn1_modules==0.4.2",
         "requests==2.32.5",
         "rsa==4.9.1",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "google-auth==2.41.1"
     },
@@ -14360,7 +14307,7 @@
         "google-auth==2.41.1",
         "grpcio-status==1.76.0",
         "grpcio==1.76.0",
-        "importlib-metadata==6.11.0"
+        "importlib_metadata==8.7.0"
       ],
       "ref": "google-cloud-core==2.5.0"
     },
@@ -14371,11 +14318,15 @@
         "google-cloud-core==2.5.0",
         "google-crc32c==1.7.1",
         "google-resumable-media==2.8.0",
-        "opentelemetry-api==1.39.0",
+        "grpc-google-iam-v1==0.14.3",
+        "grpcio-status==1.76.0",
+        "grpcio==1.76.0",
+        "opentelemetry-api==1.39.1",
+        "proto-plus==1.26.1",
         "protobuf==6.33.2",
         "requests==2.32.5"
       ],
-      "ref": "google-cloud-storage==3.6.0"
+      "ref": "google-cloud-storage==3.7.0"
     },
     {
       "dependsOn": [
@@ -14410,7 +14361,7 @@
     },
     {
       "dependsOn": [
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "ply==3.11",
         "pyparsing==3.2.5"
       ],
@@ -14502,10 +14453,18 @@
       "ref": "gto==1.9.0"
     },
     {
+      "dependsOn": [
+        "importlib_metadata==8.7.0",
+        "packaging==25.0",
+        "tornado==6.5.3"
+      ],
+      "ref": "gunicorn==23.0.0"
+    },
+    {
       "ref": "h11==0.16.0"
     },
     {
-      "ref": "htmlmin==0.1.12"
+      "ref": "hf-xet==1.2.0"
     },
     {
       "dependsOn": [
@@ -14546,14 +14505,15 @@
         "Jinja2==3.1.6",
         "PyYAML==6.0.3",
         "aiohttp==3.13.2",
-        "fastapi==0.124.0",
+        "fastapi==0.124.2",
         "filelock==3.20.0",
         "fsspec==2025.3.0",
+        "hf-xet==1.2.0",
         "httpx==0.28.1",
         "itsdangerous==2.2.0",
         "jedi==0.19.2",
         "mypy==1.19.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "packaging==25.0",
         "pillow==12.0.0",
         "pydot==4.0.1",
@@ -14565,7 +14525,7 @@
         "types-requests==2.32.4.20250913",
         "types-tqdm==4.67.0.20250809",
         "typing_extensions==4.15.0",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "huggingface-hub==0.36.0"
     },
@@ -14590,22 +14550,22 @@
         "typing_extensions==4.15.0",
         "zipp==3.23.0"
       ],
-      "ref": "importlib-metadata==6.11.0"
+      "ref": "importlib_metadata==8.7.0"
     },
     {
       "dependsOn": [
         "comm==0.2.3",
-        "debugpy==1.8.17",
+        "debugpy==1.8.18",
         "ipython==9.8.0",
-        "jupyter_client==8.6.3",
+        "jupyter_client==8.7.0",
         "jupyter_core==5.9.1",
         "matplotlib-inline==0.2.1",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "nest-asyncio==1.6.0",
         "packaging==25.0",
         "psutil==7.1.3",
         "pyzmq==27.1.0",
-        "tornado==6.5.2",
+        "tornado==6.5.3",
         "traitlets==5.14.3"
       ],
       "ref": "ipykernel==7.1.0"
@@ -14621,12 +14581,13 @@
         "ipython_pygments_lexers==1.1.1",
         "jedi==0.19.2",
         "matplotlib-inline==0.2.1",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "nbclient==0.10.2",
         "nbformat==5.10.4",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "packaging==25.0",
         "pandas==2.3.3",
+        "pexpect==4.9.0",
         "prompt_toolkit==3.0.52",
         "setuptools==80.9.0",
         "stack-data==0.6.3",
@@ -14680,7 +14641,7 @@
     {
       "dependsOn": [
         "Jinja2==3.1.6",
-        "MarkupSafe==2.1.5",
+        "MarkupSafe==3.0.3",
         "Pygments==2.19.2",
         "attrs==25.4.0",
         "babel==2.17.0",
@@ -14694,7 +14655,7 @@
         "pytz==2025.2",
         "requests==2.32.5",
         "six==1.17.0",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "jedi==0.19.2"
     },
@@ -14705,7 +14666,7 @@
       "ref": "jmespath==0.10.0"
     },
     {
-      "ref": "joblib==1.1.1"
+      "ref": "joblib==1.5.2"
     },
     {
       "ref": "json-api-doc==0.15.0"
@@ -14776,23 +14737,23 @@
     },
     {
       "dependsOn": [
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "jupyter_server==2.17.0"
       ],
       "ref": "jupyter-lsp==2.3.0"
     },
     {
       "dependsOn": [
-        "importlib-metadata==6.11.0",
+        "anyio==4.12.0",
         "ipykernel==7.1.0",
         "jupyter_core==5.9.1",
         "mypy==1.19.0",
         "python-dateutil==2.9.0.post0",
         "pyzmq==27.1.0",
-        "tornado==6.5.2",
+        "tornado==6.5.3",
         "traitlets==5.14.3"
       ],
-      "ref": "jupyter_client==8.6.3"
+      "ref": "jupyter_client==8.7.0"
     },
     {
       "dependsOn": [
@@ -14810,19 +14771,17 @@
         "argon2-cffi==25.1.0",
         "ipykernel==7.1.0",
         "jupyter-events==0.12.0",
-        "jupyter_client==8.6.3",
+        "jupyter_client==8.7.0",
         "jupyter_core==5.9.1",
         "jupyter_server_terminals==0.5.3",
         "nbconvert==7.16.6",
         "nbformat==5.10.4",
-        "overrides==7.7.0",
         "packaging==25.0",
         "prometheus_client==0.23.1",
-        "pywinpty==3.0.2",
         "pyzmq==27.1.0",
         "requests==2.32.5",
         "terminado==0.18.1",
-        "tornado==6.5.2",
+        "tornado==6.5.3",
         "traitlets==5.14.3",
         "typing_extensions==4.15.0",
         "websocket-client==1.9.0"
@@ -14836,9 +14795,8 @@
         "mistune==3.1.4",
         "nbformat==5.10.4",
         "packaging==25.0",
-        "pywinpty==3.0.2",
         "terminado==0.18.1",
-        "tornado==6.5.2"
+        "tornado==6.5.3"
       ],
       "ref": "jupyter_server_terminals==0.5.3"
     },
@@ -14847,7 +14805,7 @@
         "Jinja2==3.1.6",
         "async-lru==2.0.5",
         "httpx==0.28.1",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "ipykernel==7.1.0",
         "ipython==9.8.0",
         "ipywidgets==8.1.8",
@@ -14855,17 +14813,17 @@
         "jupyter_core==5.9.1",
         "jupyter_server==2.17.0",
         "jupyterlab_server==2.28.0",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "nbconvert==7.16.6",
         "notebook_shim==0.2.4",
         "packaging==25.0",
         "pandas==2.3.3",
         "pydantic==2.12.5",
         "requests==2.32.5",
-        "scipy==1.13.1",
+        "scipy==1.15.3",
         "setuptools==80.9.0",
         "tomli==2.3.0",
-        "tornado==6.5.2",
+        "tornado==6.5.3",
         "traitlets==5.14.3"
       ],
       "ref": "jupyterlab==4.5.0"
@@ -14878,7 +14836,7 @@
         "Jinja2==3.1.6",
         "Werkzeug==3.1.4",
         "babel==2.17.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "ipykernel==7.1.0",
         "json5==0.12.1",
         "jsonschema==4.25.1",
@@ -14908,7 +14866,7 @@
         "tqdm==4.67.1",
         "types-requests==2.32.4.20250913",
         "types-tqdm==4.67.0.20250809",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "kaggle==1.8.2"
     },
@@ -14936,7 +14894,7 @@
     {
       "dependsOn": [
         "PyYAML==6.0.3",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "amqp==5.3.1",
         "azure-identity==1.25.1",
         "boto3==1.41.5",
@@ -14944,7 +14902,7 @@
         "packaging==25.0",
         "protobuf==6.33.2",
         "tzdata==2025.2",
-        "urllib3==2.6.1",
+        "urllib3==2.6.2",
         "vine==5.1.0"
       ],
       "ref": "kombu==5.6.1"
@@ -14953,7 +14911,7 @@
       "dependsOn": [
         "PyYAML==6.0.3",
         "jsonpatch==1.33",
-        "langsmith==0.4.56",
+        "langsmith==0.4.59",
         "packaging==25.0",
         "pydantic==2.12.5",
         "tenacity==9.1.2",
@@ -14970,10 +14928,10 @@
     {
       "dependsOn": [
         "PyYAML==6.0.3",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "langchain-core==0.3.80",
         "langchain-text-splitters==0.3.11",
-        "langsmith==0.4.56",
+        "langsmith==0.4.59",
         "pydantic==2.12.5",
         "requests==2.32.5"
       ],
@@ -14988,8 +14946,8 @@
     {
       "dependsOn": [
         "httpx==0.28.1",
-        "opentelemetry-api==1.39.0",
-        "opentelemetry-sdk==1.39.0",
+        "opentelemetry-api==1.39.1",
+        "opentelemetry-sdk==1.39.1",
         "orjson==3.11.5",
         "packaging==25.0",
         "pydantic==2.12.5",
@@ -14999,7 +14957,7 @@
         "uuid_utils==0.12.0",
         "zstandard==0.25.0"
       ],
-      "ref": "langsmith==0.4.56"
+      "ref": "langsmith==0.4.59"
     },
     {
       "dependsOn": [
@@ -15032,10 +14990,11 @@
         "click==8.3.1",
         "cryptography==43.0.3",
         "diskcache==5.6.3",
-        "fastapi==0.124.0",
+        "fastapi==0.124.2",
         "fastuuid==0.14.0",
+        "gunicorn==23.0.0",
         "httpx==0.28.1",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "jsonschema==4.25.1",
         "mlflow==3.7.0",
         "openai==1.109.1",
@@ -15096,26 +15055,17 @@
         "cycler==0.12.1",
         "fonttools==4.61.0",
         "kiwisolver==1.4.9",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "packaging==25.0",
         "pillow==12.0.0",
         "pyparsing==3.2.5",
         "python-dateutil==2.9.0.post0",
         "setuptools==80.9.0"
       ],
-      "ref": "matplotlib==3.10.7"
+      "ref": "matplotlib==3.10.8"
     },
     {
       "ref": "mdurl==0.1.2"
-    },
-    {
-      "dependsOn": [
-        "matplotlib==3.10.7",
-        "numpy==1.26.4",
-        "scipy==1.13.1",
-        "seaborn==0.13.2"
-      ],
-      "ref": "missingno==0.5.2"
     },
     {
       "dependsOn": [
@@ -15138,15 +15088,6 @@
     },
     {
       "dependsOn": [
-        "asgiref==3.11.0",
-        "httpx==0.28.1",
-        "pydantic==2.12.5",
-        "requests==2.32.5"
-      ],
-      "ref": "mixpanel==5.0.0"
-    },
-    {
-      "dependsOn": [
         "GitPython==3.1.45",
         "PyYAML==6.0.3",
         "aiohttp==3.13.2",
@@ -15155,14 +15096,14 @@
         "cachetools==6.2.2",
         "click==8.3.1",
         "cloudpickle==3.1.2",
-        "databricks-sdk==0.73.0",
-        "fastapi==0.124.0",
-        "google-cloud-storage==3.6.0",
-        "importlib-metadata==6.11.0",
+        "databricks-sdk==0.74.0",
+        "fastapi==0.124.2",
+        "google-cloud-storage==3.7.0",
+        "importlib_metadata==8.7.0",
         "langchain==0.3.27",
-        "opentelemetry-api==1.39.0",
-        "opentelemetry-proto==1.39.0",
-        "opentelemetry-sdk==1.39.0",
+        "opentelemetry-api==1.39.1",
+        "opentelemetry-proto==1.39.1",
+        "opentelemetry-sdk==1.39.1",
         "packaging==25.0",
         "protobuf==6.33.2",
         "pyarrow==22.0.0",
@@ -15179,10 +15120,10 @@
     {
       "dependsOn": [
         "cachetools==6.2.2",
-        "databricks-sdk==0.73.0",
-        "opentelemetry-api==1.39.0",
-        "opentelemetry-proto==1.39.0",
-        "opentelemetry-sdk==1.39.0",
+        "databricks-sdk==0.74.0",
+        "opentelemetry-api==1.39.1",
+        "opentelemetry-proto==1.39.1",
+        "opentelemetry-sdk==1.39.1",
         "packaging==25.0",
         "protobuf==6.33.2",
         "pydantic==2.12.5"
@@ -15192,7 +15133,7 @@
     {
       "dependsOn": [
         "Flask==3.1.2",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "aiohttp==3.13.2",
         "alembic==1.17.2",
         "boto3==1.41.5",
@@ -15200,23 +15141,23 @@
         "click==8.3.1",
         "cryptography==43.0.3",
         "docker==7.1.0",
-        "fastapi==0.124.0",
+        "fastapi==0.124.2",
         "flask-cors==6.0.1",
-        "google-cloud-storage==3.6.0",
+        "google-cloud-storage==3.7.0",
         "graphene==3.4.3",
+        "gunicorn==23.0.0",
         "huey==2.5.5",
         "langchain==0.3.27",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mlflow-skinny==3.7.0",
         "mlflow-tracing==3.7.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
         "pyarrow==22.0.0",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3",
         "tiktoken==0.12.0",
-        "uvicorn==0.38.0",
-        "waitress==3.0.2"
+        "uvicorn==0.38.0"
       ],
       "ref": "mlflow==3.7.0"
     },
@@ -15245,9 +15186,6 @@
         "typing_extensions==4.15.0"
       ],
       "ref": "multidict==6.7.0"
-    },
-    {
-      "ref": "multimethod==2.0.2"
     },
     {
       "dependsOn": [
@@ -15287,7 +15225,7 @@
         "ipykernel==7.1.0",
         "ipython==9.8.0",
         "ipywidgets==8.1.8",
-        "jupyter_client==8.6.3",
+        "jupyter_client==8.7.0",
         "jupyter_core==5.9.1",
         "nbconvert==7.16.6",
         "nbformat==5.10.4",
@@ -15298,12 +15236,12 @@
     {
       "dependsOn": [
         "Jinja2==3.1.6",
-        "MarkupSafe==2.1.5",
+        "MarkupSafe==3.0.3",
         "Pygments==2.19.2",
         "beautifulsoup4==4.14.3",
         "bleach==6.3.0",
         "defusedxml==0.7.1",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "ipykernel==7.1.0",
         "ipython==9.8.0",
         "ipywidgets==8.1.8",
@@ -15314,7 +15252,7 @@
         "nbformat==5.10.4",
         "packaging==25.0",
         "pandocfilters==1.5.1",
-        "tornado==6.5.2",
+        "tornado==6.5.3",
         "traitlets==5.14.3"
       ],
       "ref": "nbconvert==7.16.6"
@@ -15335,7 +15273,7 @@
         "requests-toolbelt==1.0.0",
         "tqdm==4.67.1",
         "typing_extensions==4.15.0",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "nemollm==0.3.5"
     },
@@ -15345,14 +15283,14 @@
     {
       "dependsOn": [
         "lxml==6.0.2",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mypy==1.19.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
         "pillow==12.0.0",
         "pydot==4.0.1",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3",
         "seaborn==0.13.2",
         "sympy==1.14.0",
         "wheel==0.45.1"
@@ -15365,14 +15303,14 @@
     {
       "dependsOn": [
         "click==8.3.1",
-        "joblib==1.1.1",
-        "matplotlib==3.10.7",
-        "numpy==1.26.4",
+        "joblib==1.5.2",
+        "matplotlib==3.10.8",
+        "numpy==2.3.5",
         "pyparsing==3.2.5",
         "regex==2025.11.3",
         "requests==2.32.5",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3",
         "tqdm==4.67.1"
       ],
       "ref": "nltk==3.9.2"
@@ -15384,13 +15322,72 @@
       "ref": "notebook_shim==0.2.4"
     },
     {
-      "ref": "numpy==1.26.4"
+      "ref": "numpy==2.3.5"
     },
     {
       "dependsOn": [
         "requests==2.32.5"
       ],
       "ref": "nvdlib==0.8.3"
+    },
+    {
+      "ref": "nvidia-cublas-cu12==12.8.4.1"
+    },
+    {
+      "ref": "nvidia-cuda-cupti-cu12==12.8.90"
+    },
+    {
+      "ref": "nvidia-cuda-nvrtc-cu12==12.8.93"
+    },
+    {
+      "ref": "nvidia-cuda-runtime-cu12==12.8.90"
+    },
+    {
+      "dependsOn": [
+        "nvidia-cublas-cu12==12.8.4.1"
+      ],
+      "ref": "nvidia-cudnn-cu12==9.10.2.21"
+    },
+    {
+      "dependsOn": [
+        "nvidia-nvjitlink-cu12==12.8.93"
+      ],
+      "ref": "nvidia-cufft-cu12==11.3.3.83"
+    },
+    {
+      "ref": "nvidia-cufile-cu12==1.13.1.3"
+    },
+    {
+      "ref": "nvidia-curand-cu12==10.3.9.90"
+    },
+    {
+      "dependsOn": [
+        "nvidia-cublas-cu12==12.8.4.1",
+        "nvidia-cusparse-cu12==12.5.8.93",
+        "nvidia-nvjitlink-cu12==12.8.93"
+      ],
+      "ref": "nvidia-cusolver-cu12==11.7.3.90"
+    },
+    {
+      "dependsOn": [
+        "nvidia-nvjitlink-cu12==12.8.93"
+      ],
+      "ref": "nvidia-cusparse-cu12==12.5.8.93"
+    },
+    {
+      "ref": "nvidia-cusparselt-cu12==0.7.1"
+    },
+    {
+      "ref": "nvidia-nccl-cu12==2.27.5"
+    },
+    {
+      "ref": "nvidia-nvjitlink-cu12==12.8.93"
+    },
+    {
+      "ref": "nvidia-nvshmem-cu12==3.3.20"
+    },
+    {
+      "ref": "nvidia-nvtx-cu12==12.8.90"
     },
     {
       "dependsOn": [
@@ -15438,7 +15435,7 @@
         "distro==1.9.0",
         "httpx==0.28.1",
         "jiter==0.12.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
         "pydantic==2.12.5",
         "sniffio==1.3.1",
@@ -15449,31 +15446,31 @@
     },
     {
       "dependsOn": [
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "typing_extensions==4.15.0"
       ],
-      "ref": "opentelemetry-api==1.39.0"
+      "ref": "opentelemetry-api==1.39.1"
     },
     {
       "dependsOn": [
         "protobuf==6.33.2"
       ],
-      "ref": "opentelemetry-proto==1.39.0"
+      "ref": "opentelemetry-proto==1.39.1"
     },
     {
       "dependsOn": [
-        "opentelemetry-api==1.39.0",
-        "opentelemetry-semantic-conventions==0.60b0",
+        "opentelemetry-api==1.39.1",
+        "opentelemetry-semantic-conventions==0.60b1",
         "typing_extensions==4.15.0"
       ],
-      "ref": "opentelemetry-sdk==1.39.0"
+      "ref": "opentelemetry-sdk==1.39.1"
     },
     {
       "dependsOn": [
-        "opentelemetry-api==1.39.0",
+        "opentelemetry-api==1.39.1",
         "typing_extensions==4.15.0"
       ],
-      "ref": "opentelemetry-semantic-conventions==0.60b0"
+      "ref": "opentelemetry-semantic-conventions==0.60b1"
     },
     {
       "ref": "orjson==3.11.5"
@@ -15500,11 +15497,8 @@
       "ref": "ossfs==2025.5.0"
     },
     {
-      "ref": "overrides==7.7.0"
-    },
-    {
       "dependsOn": [
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "black==25.12.0",
         "mypy==1.19.0",
         "setuptools==80.9.0",
@@ -15518,44 +15512,18 @@
     {
       "dependsOn": [
         "Jinja2==3.1.6",
-        "MarkupSafe==2.1.5",
-        "PyYAML==6.0.3",
-        "htmlmin==0.1.12",
-        "ipywidgets==8.1.8",
-        "joblib==1.1.1",
-        "jupyter_client==8.6.3",
-        "jupyter_core==5.9.1",
-        "matplotlib==3.10.7",
-        "missingno==0.5.2",
-        "multimethod==2.0.2",
-        "numpy==1.26.4",
-        "pandas==2.3.3",
-        "phik==0.12.5",
-        "pydantic==2.12.5",
-        "requests==2.32.5",
-        "scipy==1.13.1",
-        "seaborn==0.13.2",
-        "tangled-up-in-unicode==0.2.0",
-        "tqdm==4.67.1",
-        "visions==0.7.4"
-      ],
-      "ref": "pandas-profiling==3.2.0"
-    },
-    {
-      "dependsOn": [
-        "Jinja2==3.1.6",
-        "SQLAlchemy==2.0.44",
+        "SQLAlchemy==2.0.45",
         "beautifulsoup4==4.14.3",
         "fsspec==2025.3.0",
         "gcsfs==2025.3.0",
         "lxml==6.0.2",
-        "matplotlib==3.10.7",
-        "numpy==1.26.4",
+        "matplotlib==3.10.8",
+        "numpy==2.3.5",
         "pyarrow==22.0.0",
         "python-dateutil==2.9.0.post0",
         "pytz==2025.2",
         "s3fs==2025.3.0",
-        "scipy==1.13.1",
+        "scipy==1.15.3",
         "tabulate==0.9.0",
         "tzdata==2025.2",
         "zstandard==0.25.0"
@@ -15576,13 +15544,9 @@
     },
     {
       "dependsOn": [
-        "joblib==1.1.1",
-        "matplotlib==3.10.7",
-        "numpy==1.26.4",
-        "pandas==2.3.3",
-        "scipy==1.13.1"
+        "ptyprocess==0.7.0"
       ],
-      "ref": "phik==0.12.5"
+      "ref": "pexpect==4.9.0"
     },
     {
       "dependsOn": [
@@ -15641,12 +15605,14 @@
         "black==25.12.0",
         "colorama==0.4.6",
         "packaging==25.0",
-        "pywin32==311",
         "requests==2.32.5",
         "setuptools==80.9.0",
         "wheel==0.45.1"
       ],
       "ref": "psutil==7.1.3"
+    },
+    {
+      "ref": "ptyprocess==0.7.0"
     },
     {
       "ref": "pure_eval==0.2.3"
@@ -15737,12 +15703,6 @@
     },
     {
       "dependsOn": [
-        "mypy==1.19.0"
-      ],
-      "ref": "pyreadline3==3.5.4"
-    },
-    {
-      "dependsOn": [
         "six==1.17.0"
       ],
       "ref": "python-dateutil==2.9.0.post0"
@@ -15764,7 +15724,7 @@
       "ref": "python-json-logger==4.0.0"
     },
     {
-      "ref": "python-magic-bin==0.4.14"
+      "ref": "python-magic==0.4.27"
     },
     {
       "dependsOn": [
@@ -15783,12 +15743,6 @@
     },
     {
       "ref": "pytz==2025.2"
-    },
-    {
-      "ref": "pywin32==311"
-    },
-    {
-      "ref": "pywinpty==3.0.2"
     },
     {
       "dependsOn": [
@@ -15844,7 +15798,7 @@
         "chardet==5.2.0",
         "charset-normalizer==3.4.4",
         "idna==3.11",
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "requests==2.32.5"
     },
@@ -15906,7 +15860,7 @@
     {
       "dependsOn": [
         "huggingface-hub==0.36.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "packaging==25.0",
         "torch==2.9.1"
       ],
@@ -15947,29 +15901,29 @@
     },
     {
       "dependsOn": [
-        "black==25.12.0",
-        "joblib==1.1.1",
-        "matplotlib==3.10.7",
+        "joblib==1.5.2",
+        "matplotlib==3.10.8",
         "mypy==1.19.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
         "pillow==12.0.0",
-        "scipy==1.13.1",
+        "pyarrow==22.0.0",
+        "scipy==1.15.3",
         "seaborn==0.13.2",
         "threadpoolctl==3.6.0"
       ],
-      "ref": "scikit-learn==1.3.0"
+      "ref": "scikit-learn==1.8.0"
     },
     {
       "dependsOn": [
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mpmath==1.3.0",
         "mypy==1.19.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "threadpoolctl==3.6.0",
         "typing_extensions==4.15.0"
       ],
-      "ref": "scipy==1.13.1"
+      "ref": "scipy==1.15.3"
     },
     {
       "dependsOn": [
@@ -15992,12 +15946,12 @@
       "dependsOn": [
         "PyYAML==6.0.3",
         "ipykernel==7.1.0",
-        "matplotlib==3.10.7",
+        "matplotlib==3.10.8",
         "mypy==1.19.0",
         "nbconvert==7.16.6",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "pandas==2.3.3",
-        "scipy==1.13.1"
+        "scipy==1.15.3"
       ],
       "ref": "seaborn==0.13.2"
     },
@@ -16010,7 +15964,7 @@
     {
       "dependsOn": [
         "filelock==3.20.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "mypy==1.19.0",
         "packaging==25.0",
         "pip==25.3",
@@ -16110,19 +16064,16 @@
       "ref": "tabulate==0.9.0"
     },
     {
-      "ref": "tangled-up-in-unicode==0.2.0"
-    },
-    {
       "dependsOn": [
-        "tornado==6.5.2"
+        "tornado==6.5.3"
       ],
       "ref": "tenacity==9.1.2"
     },
     {
       "dependsOn": [
         "mypy==1.19.0",
-        "pywinpty==3.0.2",
-        "tornado==6.5.2",
+        "ptyprocess==0.7.0",
+        "tornado==6.5.3",
         "traitlets==5.14.3"
       ],
       "ref": "terminado==0.18.1"
@@ -16151,7 +16102,7 @@
         "black==25.12.0",
         "datasets==3.6.0",
         "huggingface-hub==0.36.0",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "requests==2.32.5"
       ],
       "ref": "tokenizers==0.22.1"
@@ -16169,14 +16120,30 @@
         "filelock==3.20.0",
         "fsspec==2025.3.0",
         "networkx==3.6.1",
+        "nvidia-cublas-cu12==12.8.4.1",
+        "nvidia-cuda-cupti-cu12==12.8.90",
+        "nvidia-cuda-nvrtc-cu12==12.8.93",
+        "nvidia-cuda-runtime-cu12==12.8.90",
+        "nvidia-cudnn-cu12==9.10.2.21",
+        "nvidia-cufft-cu12==11.3.3.83",
+        "nvidia-cufile-cu12==1.13.1.3",
+        "nvidia-curand-cu12==10.3.9.90",
+        "nvidia-cusolver-cu12==11.7.3.90",
+        "nvidia-cusparse-cu12==12.5.8.93",
+        "nvidia-cusparselt-cu12==0.7.1",
+        "nvidia-nccl-cu12==2.27.5",
+        "nvidia-nvjitlink-cu12==12.8.93",
+        "nvidia-nvshmem-cu12==3.3.20",
+        "nvidia-nvtx-cu12==12.8.90",
         "setuptools==80.9.0",
         "sympy==1.14.0",
+        "triton==3.5.1",
         "typing_extensions==4.15.0"
       ],
       "ref": "torch==2.9.1"
     },
     {
-      "ref": "tornado==6.5.2"
+      "ref": "tornado==6.5.3"
     },
     {
       "dependsOn": [
@@ -16202,16 +16169,17 @@
         "beautifulsoup4==4.14.3",
         "datasets==3.6.0",
         "dill==0.3.8",
-        "fastapi==0.124.0",
+        "fastapi==0.124.2",
         "filelock==3.20.0",
         "ftfy==6.3.1",
+        "hf-xet==1.2.0",
         "huggingface-hub==0.36.0",
-        "importlib-metadata==6.11.0",
+        "importlib_metadata==8.7.0",
         "nltk==3.9.2",
-        "numpy==1.26.4",
+        "numpy==2.3.5",
         "openai==1.109.1",
-        "opentelemetry-api==1.39.0",
-        "opentelemetry-sdk==1.39.0",
+        "opentelemetry-api==1.39.1",
+        "opentelemetry-sdk==1.39.1",
         "packaging==25.0",
         "pandas==2.3.3",
         "pillow==12.0.0",
@@ -16222,18 +16190,29 @@
         "requests==2.32.5",
         "rich==14.2.0",
         "safetensors==0.7.0",
-        "scikit-learn==1.3.0",
-        "scipy==1.13.1",
+        "scikit-learn==1.8.0",
+        "scipy==1.15.3",
         "sentencepiece==0.2.1",
         "starlette==0.50.0",
         "tiktoken==0.12.0",
         "tokenizers==0.22.1",
         "torch==2.9.1",
         "tqdm==4.67.1",
-        "urllib3==2.6.1",
+        "urllib3==2.6.2",
         "uvicorn==0.38.0"
       ],
       "ref": "transformers==4.56.2"
+    },
+    {
+      "dependsOn": [
+        "importlib_metadata==8.7.0",
+        "matplotlib==3.10.8",
+        "numpy==2.3.5",
+        "pandas==2.3.3",
+        "scipy==1.15.3",
+        "tabulate==0.9.0"
+      ],
+      "ref": "triton==3.5.1"
     },
     {
       "dependsOn": [
@@ -16246,7 +16225,7 @@
     },
     {
       "dependsOn": [
-        "urllib3==2.6.1"
+        "urllib3==2.6.2"
       ],
       "ref": "types-requests==2.32.4.20250913"
     },
@@ -16291,7 +16270,7 @@
       "ref": "uritemplate==4.2.0"
     },
     {
-      "ref": "urllib3==2.6.1"
+      "ref": "urllib3==2.6.2"
     },
     {
       "ref": "uuid_utils==0.12.0"
@@ -16311,31 +16290,7 @@
       "ref": "vine==5.1.0"
     },
     {
-      "dependsOn": [
-        "ImageHash==4.3.2",
-        "attrs==25.4.0",
-        "black==25.12.0",
-        "ipython==9.8.0",
-        "matplotlib==3.10.7",
-        "multimethod==2.0.2",
-        "mypy==1.19.0",
-        "networkx==3.6.1",
-        "numpy==1.26.4",
-        "pandas==2.3.3",
-        "pillow==12.0.0",
-        "pyarrow==22.0.0",
-        "pydot==4.0.1",
-        "setuptools==80.9.0",
-        "tangled-up-in-unicode==0.2.0",
-        "wheel==0.45.1"
-      ],
-      "ref": "visions==0.7.4"
-    },
-    {
       "ref": "voluptuous==0.15.2"
-    },
-    {
-      "ref": "waitress==3.0.2"
     },
     {
       "dependsOn": [
@@ -16429,7 +16384,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2025-12-09T17:37:31.889749+00:00",
+    "timestamp": "2025-12-11T21:12:03.983391+00:00",
     "tools": {
       "components": [
         {
@@ -16533,7 +16488,7 @@
       ]
     }
   },
-  "serialNumber": "urn:uuid:21b30575-ee6e-4b79-950c-2cb68e1b08c1",
+  "serialNumber": "urn:uuid:5d6745d1-c96f-4d0a-8934-984074acc1fd",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
